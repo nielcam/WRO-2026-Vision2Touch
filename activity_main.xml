@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    This is the SCREEN LAYOUT for the training/data-collection page.
+    Think of this file as just deciding WHERE things appear on screen
+    (the camera preview, a text box, a button, a counter).
+    The actual "brain" logic lives in TrainingActivity.kt
+-->
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_image">
+    <!-- This shows the live camera feed, like a viewfinder -->
+
+
+    <!-- This box holds all the zbuttons/text at the bottom of the screen -->
+    <LinearLayout
+        android:id="@+id/controlsLayout"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <!-- Where you type the name of the sign you're currently recording, e.g. "A" or "Hello" -->
+        <!--<EditText
+            android:id="@+id/signLabelInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Type the sign name here (e.g. A, Hello)" /> -->
+
+        <!-- Tap this to start/stop saving landmark data for the sign you typed above -->
+        <!--<Button
+            android:id="@+id/recordButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start Recording" /> -->
+
+        <!-- Shows how many examples you've saved so far for the current sign -->
+        <!--<TextView
+            android:id="@+id/countText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:text="Samples collected: 0" /> -->
+
+        <Button
+            android:id="@+id/btnTrain"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TRAIN FURTHER"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#FF9800" />
+
+        <!--<TextView
+            android:id="@+id/detectedSignText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No sign detected"
+            android:textSize="24sp"
+            android:gravity="center"
+            android:padding="16dp" /> -->
+
+        <Button
+            android:id="@+id/btnRun"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Run Model"
+            android:backgroundTint="#FF9800" />
+
+        <Button
+            android:id="@+id/btnSpeech"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Speak"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#FF9800" />
+        <TextView
+            android:id="@+id/speechResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your spoken words will appear here"
+            android:textSize="20sp"
+            android:textColor="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
